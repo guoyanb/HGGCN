@@ -15,7 +15,7 @@ tensorflow-gpu            2.2.0
 ## Run the HGGCN model 
 ### Luo dataset 
 
-    python main_luo_all_networks.py
+    python main_luo.py
 
 ### Yamanishi dataset 
 
